@@ -88,3 +88,9 @@ $ kubectl completion bash | sed s/kubectl/kc/g > kc
 $ sudo cp kc /usr/local/bash_completion.d
 ```
 のようにすればよいだけである（CentOSの場合は、コピー先は/etc/bash_completion.d）。
+
+いずれも、インストール・設定を行った後で、
+```
+. .bash_profile
+```
+などとして設定を読み込むか、新しくシェルを起動することで、補完が有効化される。
