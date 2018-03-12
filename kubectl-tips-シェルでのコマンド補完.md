@@ -35,7 +35,7 @@ delete    describe  drain
 ```
 のように、候補を絞り込むこともできる。
 
-##bashでのコマンド補完の有効化
+## bashでのコマンド補完の有効化
 bashを使用している場合、bash-completionが導入されていなければ、最初にbash-completionをインストールする必要がある。
 ```
 [Mac]
@@ -54,7 +54,7 @@ CentOSの場合は、yumでのインストール時に
 ```
 というファイルが作られるので、明示的に何かをする必要はない。
 
-##kubectl用補完定義ファイルの生成
+## kubectl用補完定義ファイルの生成
 ```
 $ kubectl completion bash > kubectl
 ```
@@ -69,7 +69,7 @@ $ sudo cp kubectl /etc/bash_completion.d
 ```
 のように、所定のディレクトリに配置すれば、kubectlコマンドへの補完が行われるようになる。
 
-###kubectlコマンドにエイリアスを設定している場合
+### kubectlコマンドにエイリアスを設定している場合
 kubectlと打つのが面倒なので、
 ```
 alias kc=kubectl
