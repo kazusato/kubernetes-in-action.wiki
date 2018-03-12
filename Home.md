@@ -1,1 +1,2 @@
-Welcome to the kubernetes-in-action wiki!
+# kubectl tips
+- [[kubectl tips シェルでのコマンド補完]]
